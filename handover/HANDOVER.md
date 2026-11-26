@@ -15,6 +15,11 @@ This repository is structured as a professional profile system that supports fas
 - cv/generated/: finalized, role-specific CV outputs.
 - Documents/: optional exported PDF versions.
 
+## Landing Page and CV Build
+- site/index.html, site/de/index.html and cv/generated/cv-{en,de}.tex are generated; do not edit them.
+- Edit content/data.yaml, content/en.yaml and content/de.yaml, then run ./tools/build.ps1 (see cv/README.md).
+- Keep README.md and the narrative documents in sync with content/en.yaml when numbers or wording change.
+
 ## Operating Workflow
 1. Capture role requirements with targets/job-searches/job-requirements-template.md.
 2. Select matching strengths and evidence from profile/master and profile/evidence.

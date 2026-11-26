@@ -11,7 +11,7 @@ This file links achievements to proof points that can be selected during CV tail
 ## Patent Evidence
 - WO2020083962A1: Apparatus and control unit for automating a state change of a window pane of a vehicle.
 - WO2020011655A1: Method and system for detecting data in vehicles.
-- DE102018209967A1: Automated configuration of vehicle functions.
+- DE102018209967A1: Method for automatically configuring a function in a vehicle.
 
 ## Standards and Ecosystem Evidence
 - Closely aligned with COVESA: guides BMW's COVESA liaison department and gives implementation feedback to the VSS community.

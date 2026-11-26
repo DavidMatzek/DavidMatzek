@@ -28,7 +28,7 @@ Focus:
 ---
 
 ### [DE102018209967A1](https://worldwide.espacenet.com/patent/search/family/068805912/publication/DE102018209967A1?q=pn%3DDE102018209967A1)
-**Automated configuration of vehicle functions**
+**Method for automatically configuring a function in a vehicle**
 
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/427528d9-e69b-43a0-ae8d-5cb02ab3a3b4" />
 

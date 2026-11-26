@@ -1,156 +1,121 @@
 # David Matzek
 
-Senior Data and Systems Architect with BMW since 2010: 9 years in engineering,
-5 of them in data architecture, in complex, regulated environments.
+Senior Data & Systems Architect, Munich (hybrid) — open to permanent senior roles.
 
-## Value Proposition
+**AI automation for data-model governance.** With BMW since 2010: 9 years in
+engineering, 5 of them in data architecture. I own BMW's VSS vehicle-data model
+(180+ consuming applications) and built a 7-agent AI system that replaced two
+consultants and one internal position (~2.5 FTE) for governance, CI/CD and
+release work — while weekly releases continued.
 
-When budget cuts hit, I replace slow, manual work — and the consultant spend
-behind it — with automation that cuts cost, speeds up delivery, and keeps
-working long after I've moved on.
+- Live site (EN/DE): [davidmatzek.github.io/DavidMatzek](https://davidmatzek.github.io/DavidMatzek/)
+- CV (2 pages, PDF): [English](https://davidmatzek.github.io/DavidMatzek/assets/David-Matzek-CV.pdf) · [Deutsch](https://davidmatzek.github.io/DavidMatzek/assets/David-Matzek-Lebenslauf.pdf)
+- [LinkedIn](https://www.linkedin.com/in/david-matzek-04114a10a) · [GitHub](https://github.com/DavidMatzek) · [david.matzek@proton.me](mailto:david.matzek@proton.me)
+
+## Profile Overview
+
+Where I help: keeping business-critical data operations running through budget
+and headcount cuts, without losing long-term architecture quality.
+
+What's next: AI is accelerating, and I want to build AI-driven data systems in
+growing markets.
+
+- Replace recurring manual work — and the consultant spend behind it — with AI automation.
+- Give leadership data-backed transparency into status, cost, and risk.
+- Keep platforms future-ready through governed evolution and release discipline.
 
 ## Proof in Numbers
 
-- Cut daily operating effort from ~24 hours to 35 minutes for a 240-consumer data-model landscape after a staffing and budget cut, replacing two consultants and one internal position (~2.5 FTE, ~€350k/year).
-- Delivered a metadata self-service capability in 20 workdays, closing a request that had been open for 6 years.
-- Kept a mission-critical, always-on data model stable through a consultant budget cut with zero service interruption.
-- Replaced status-chasing with a self-service dashboard showing exactly where each process stands, what's missing, and what to do next.
+- **~€350k/year** of governance cost avoided (~2.5 FTE: two consultants and one internal position replaced) by a 7-agent AI system.
+- **~24 h → 35 min** estimated daily effort for a 240-consumer data model (3 people × 8 h), sustained after the January 2026 budget and consultant cut.
+- **20 workdays** to deliver a self-service capability that had been open for 6 years, freeing budget for other constrained projects.
+- **180+ apps** served at a sustained weekly release cadence with far less manual overhead.
 
-## 30-Second Recruiter Snapshot
+## Featured Case: AI-Agent Automation for VSS Data-Model Governance
 
-If your teams need to deliver faster under budget pressure without breaking
-long-term architecture, this is where I help.
+BMW's VSS (Vehicle Signal Specification) repo is the data model behind the
+Vehicle Shadow stream, consumed by 180+ backend applications. Manual
+pull-request (PR) review, board triage, release orchestration and CI-fixing
+consumed ~2.5 FTE — two external consultants and one internal position — until
+the budget for that setup was cut in January 2026. Non-technical stakeholders
+couldn't contribute without engineering support.
 
-- Stabilize always-on, business-critical data operations.
-- Reduce overhead through AI-enabled automation and self-service.
-- Give full, data-backed transparency into where every process stands, what's missing, and what happens next.
-- Keep data models future-ready through governed evolution and release discipline.
+What I built:
 
-Current focus: ownership of BMW's VSS-standardized data model, stewardship
-of petabyte-scale historized data, and delivery support for EU Data Act
-implementation across consuming systems.
+- **7 purpose-built AI agents** orchestrating ~15 reusable skills: auto-triage CI failures, auto-rebase conflicts, classify EU Data Act requirements, generate changelogs and version bumps, sort the release board.
+- **"VSS Explorer" self-service UI** — contributors without repo access submit signal requests directly; a backend pipeline turns them into structured issues and auto-generates compliant PRs.
+- **Cost-aware LLM tooling** — a linter + rewriter benchmarked across 3 model tiers to pick the most cost-efficient option at equal quality.
 
-## Recent Pattern: Called In When Budget Cuts Hit
+Impact:
 
-In January 2026, budget cuts hit across the organization. Instead of pausing
-delivery, management repeatedly assigned me to the critical projects most at
-risk.
+- Avoided ~€350k/year (~2.5 FTE) of governance cost and ended the external consultant dependency, while serving 45+ regular contributors.
+- Sustained a weekly release cadence through the budget cut, redirecting freed budget to other constrained projects.
+- Delivered in parallel with a strategic `.vspec` → GraphQL (S2DM) data-model migration for the same 180+ applications.
+- Work closely with COVESA: BMW's COVESA liaison department (set up for compliance reasons) works under my guidance, and I give implementation feedback to the VSS community.
 
-Result: Each project kept moving, and the slow, manual processes that had
-been holding those teams back were replaced with automation that keeps
-working without me — a sustainable fix, not a patch.
+Why this isn't on my public GitHub: almost all of this delivery runs inside
+BMW's private GitHub Enterprise, so code and commit history can't be shared
+publicly. I'm glad to walk through the architecture, agents, and results on
+request.
 
-Why this matters for hiring teams:
+More detail: [minicases.md](minicases.md)
 
-- I get assigned the hardest problems when resources are tightest.
-- My fixes hold up after I move on to the next project.
-- Budget pressure becomes a trigger for lasting improvement, not just risk containment.
-- You always know where a process stands, because I make status visible with data, not status meetings.
+## Experience
 
-## Featured Case: Turnaround Under Budget Pressure
+| Period | Role (BMW Group) | Focus |
+| --- | --- | --- |
+| 01/2025 — today | Data Steward & Data Model Owner | VSS data model (Vehicle Shadow), 180+ consumer apps; 7 AI agents + VSS Explorer; weekly releases; `.vspec` → GraphQL (S2DM) migration |
+| 01/2023 — 12/2024 | Lead Data Designer | Early-phase data design across a 60+ ECU board net; E/E (physical bus) requirements |
+| 11/2021 — 12/2022 | E/E Data Architect | Middleware-based (ADAPT) standardization; variant management and test automation |
+| 04/2017 — 11/2021 | Specialist Function Development | Function owner, idea to go-live; ~€3M program over 3 years; 6 functions released to series |
 
-Result: Daily operating effort dropped from ~24 hours to 35 minutes for a
-240-consumer data model, a 6-year-old self-service request was delivered in
-20 workdays, and freed capacity was redirected to other budget-constrained
-projects.
+Patent filings (inventor): WO2020083962A1 (sole, granted in the US as
+US11891849B2), WO2020011655A1 (sole), DE102018209967A1 (co-inventor).
 
-Context: From January 2026, a critical data-model operation had to continue
-after staffing changes and consultant budget cuts. The prior setup required
-two external consultants and one internal position (~2.5 FTE).
+More detail: [experience.md](experience.md) · [patents-publications.md](patents-publications.md)
 
-Approach:
+## Education
 
-- System-level architecture thinking to remove structural bottlenecks.
-- AI-driven implementation support with GitHub Copilot.
-- Focused process and model refactoring, prioritizing self-service.
+- M.Sc. Systems Engineering, University of Applied Sciences Munich (10/2018 — 10/2021), in parallel to my full-time role at BMW.
+- B.Eng. Mechatronics, University of Applied Sciences Esslingen (10/2013 — 01/2017), BMW SpeedUp scholarship.
+- Exchange semester, Tecnológico de Monterrey, Mexico (08/2015 — 01/2016).
+- Apprenticeship Mechatronics (IHK), BMW Group, Munich (09/2010 — 07/2013).
 
-Why this matters for hiring teams:
+More detail: [education.md](education.md)
 
-- Delivery cost can be reduced through practical automation, not heavy process overhead.
-- Speed can increase without trading off architectural quality.
-- Teams get solutions that remain usable and maintainable over the long term.
-- Every consumer can see live, data-backed process status instead of asking for updates.
+## Areas of Expertise
 
-## What You Can Hire Me For
+- **AI-agent automation of governance & delivery** — agent architectures and reusable skills that take over PR triage, CI-fixing, release orchestration and self-service contribution.
+- **Data standardization across heterogeneous systems** — a shared semantic model and governance path that enables reuse instead of rework.
+- **Stable interfaces for software-defined platforms** — abstraction layers and interface rules that protect delivery teams from low-level volatility.
+- **Governing long-term architecture in regulated domains** — guardrails for quality, testability and maintainability without slowing teams down.
 
-### 1) Data standardization across heterogeneous systems
+More detail: [architecture.md](architecture.md) · [competencies.md](competencies.md)
 
-When teams struggle with inconsistent data models across products, domains,
-or markets, I design a shared semantic model and governance path that enables
-reuse instead of rework.
+## Skills & Tools
 
-Typical outcomes:
+- **AI & Automation:** multi-agent architecture, reusable AI skills, GitHub Copilot, MCP integration, self-service pipelines, LLM cost/performance benchmarking.
+- **Architecture & Data:** data architecture, governance & ownership, domain modeling & ontologies, interface design, semantic consistency.
+- **Methods & Engineering:** MBSE, CI/CD & automated testing, trunk-based development, semantic versioning, weekly release management.
+- **Tools:** Git & GitHub, Python, YAML, GraphQL SDL, Cloud, VS Code, COVESA VSS, JIRA & Confluence, ALM Octane.
 
-- Less model fragmentation and duplicate implementation
-- Faster onboarding of new use cases
-- Better cross-team collaboration through shared language
+More detail: [skills-tools.md](skills-tools.md)
 
-### 2) Building stable data interfaces for software-defined platforms
+## Key Terms
 
-When product speed is blocked by tight coupling and unstable contracts,
-I define abstraction layers and interface rules that protect delivery teams
-from low-level volatility.
-
-Typical outcomes:
-
-- Clear producer-consumer boundaries
-- Backward-compatible interface evolution
-- Faster feature delivery without architectural debt spikes
-
-### 3) Translating business goals into architecture decisions
-
-When stakeholders from business, product, engineering, and governance are
-misaligned, I structure trade-offs and convert strategic intent into concrete
-architecture principles and delivery choices.
-
-Typical outcomes:
-
-- Higher decision quality under time pressure
-- Transparent trade-offs and ownership
-- Better alignment between roadmap and technical implementation
-
-### 4) Governing long-term architecture in regulated environments
-
-When systems must scale safely over years, I establish architecture guardrails
-for quality, testability, and maintainability without slowing teams down.
-
-Typical outcomes:
-
-- Consistent data and interface quality
-- Reduced long-term change cost
-- Better resilience in large legacy-heavy landscapes
-
-## Selected Track Record
-
-- Led domain-wide data architecture and standardization initiatives at BMW Group.
-- Designed middleware-based data standardization approaches for complex vehicle platforms.
-- Delivered customer-facing intelligent functions from concept to series release.
-- Closely aligned with COVESA: I guide BMW's COVESA liaison department and give implementation feedback to the VSS standard.
-- Inventor on three patent filings in data-driven vehicle systems (sole inventor on two).
-
-Detailed examples:
-
-- [minicases.md](minicases.md)
-- [experience.md](experience.md)
-- [patents-publications.md](patents-publications.md)
-
-## Core Profile
-
-- Data architecture, governance, and lifecycle design
-- Domain modeling, ontologies, and semantic consistency
-- System and platform architecture for software-defined environments
-- Business-to-technology translation and stakeholder alignment
-
-More detail:
-
-- [skills-tools.md](skills-tools.md)
-- [competencies.md](competencies.md)
-- [architecture.md](architecture.md)
+- **COVESA** — Connected Vehicle Systems Alliance; the open industry body that maintains the VSS standard.
+- **VSS** — Vehicle Signal Specification; COVESA's open standard for modeling vehicle data in one shared vocabulary.
+- **S2DM** — Simplified Semantic Data Modeling; a graph/GraphQL-based way to express the VSS data model.
+- **FTE** — Full-Time Equivalent; one person's full-time workload.
+- **MBSE** — Model-Based Systems Engineering.
+- **E/E · ECU** — Electrical/Electronic architecture of a vehicle; Electronic Control Unit.
+- **MCP** — Model Context Protocol; an open standard that lets AI agents use external tools and data.
+- **EU Data Act** — EU regulation governing access to and sharing of connected-product data.
 
 ## For Recruiters and Hiring Teams
 
-If you share a target role, I can provide a role-specific CV version aligned
-to your requirements.
+If you share a target role, I can provide a role-specific CV version aligned to
+your requirements.
 
 Repository assets for tailored CV creation:
 
@@ -158,7 +123,20 @@ Repository assets for tailored CV creation:
 - [profile/evidence/highlights.md](profile/evidence/highlights.md)
 - [cv/templates/cv-tailoring-template.md](cv/templates/cv-tailoring-template.md)
 
+## How the Site and CV Are Built
+
+The landing page (EN/DE) and the 2-page CV are generated from one content
+source: `content/data.yaml` (facts) and `content/en.yaml` / `content/de.yaml`
+(text). Edit those files, not the generated HTML or TeX. Build with
+`./tools/build.ps1`; see [cv/README.md](cv/README.md).
+
 ## Contact
+
+Munich, Germany (hybrid; I live in Nördlingen).
 
 - Email: [david.matzek@proton.me](mailto:david.matzek@proton.me)
 - LinkedIn: [linkedin.com/in/david-matzek-04114a10a](https://www.linkedin.com/in/david-matzek-04114a10a)
+- GitHub: [github.com/DavidMatzek](https://github.com/DavidMatzek)
+
+Side project: automated tendering software for German trades and construction
+firms.

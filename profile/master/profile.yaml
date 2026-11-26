@@ -1,17 +1,20 @@
 person:
   name: David Matzek
   headline: Senior Data and Systems Architect
-  location: Germany
+  location: Munich, Germany (hybrid; lives in Nördlingen)
+  availability: Open to permanent senior and lead roles
   contact:
     email: david.matzek@proton.me
     linkedin: https://www.linkedin.com/in/david-matzek-04114a10a
+    github: https://github.com/DavidMatzek
+    site: https://davidmatzek.github.io/DavidMatzek/
 
 positioning:
   summary: >-
     Data and systems architect with BMW since 2010: 9 years in engineering, 5 in data architecture, in complex and regulated environments,
     focused on domain data modeling, governance, and scalable platform architectures —
     cutting operating cost and consultant dependency while accelerating delivery through
-    AI automation.
+    AI automation. Next step: building AI-driven data systems in growing markets.
   strengths:
     - Business to technology translation across product, engineering, and IT
     - Data standardization and semantic consistency in heterogeneous landscapes
@@ -30,7 +33,7 @@ value_propositions:
   - title: Business-process automation for SMEs
     outcome: Automating German tender screening (Ausschreibungen), offer creation, and invoicing for mid-sized trades.
     proof: Venture in progress.
-    visibility: landing-only   # keep out of the formal CV
+    visibility: landing-only   # footer side-project note; keep out of the formal CV
 
 ventures:
   - name: SME tender-to-invoice automation
@@ -104,6 +107,10 @@ education:
     institution: University of Applied Sciences Esslingen
     start: 2013-10
     end: 2017-01
+  - degree: Exchange semester
+    institution: Tecnológico de Monterrey, Mexico
+    start: 2015-08
+    end: 2016-01
   - degree: Apprenticeship Mechatronics (IHK)
     institution: BMW Group, Munich
     start: 2010-09

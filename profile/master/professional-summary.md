@@ -5,6 +5,8 @@ Use this as the canonical source when drafting role-specific CV summaries.
 ## Core Profile
 Senior Data and Systems Architect with BMW since 2010: 9 years in engineering, 5 of them in data architecture, in complex, regulated environments. Strong in data modeling, standardization, and governance. Bridges business, architecture, and implementation — cutting operating cost and consultant dependency while accelerating delivery and protecting long-term platform outcomes.
 
+Based in Munich (hybrid), open to permanent senior and lead roles. Next step: building AI-driven data systems in growing markets.
+
 ## Value Proposition Pillars
 - Cuts operating cost and consultant dependency by automating recurring manual governance, CI/CD, and release work.
 - Standardizes data and interfaces across heterogeneous, large-scale system landscapes.

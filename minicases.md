@@ -79,7 +79,7 @@ Reusable Method:
 
 ## Venture (in progress): Tender-to-Invoice Automation for the Mittelstand
 
-Status: In progress (from 2026). Landing-page showcase; kept out of the formal CV.
+Status: In progress (from 2026). Mentioned as a side project in the landing-page footer; kept out of the formal CV.
 
 Result (target): A product that removes the manual tender-handling burden for
 mid-sized trades — screening German public tenders (Ausschreibungen),

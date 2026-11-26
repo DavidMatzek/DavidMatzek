@@ -59,15 +59,18 @@
     <!-- HERO -->
     <section class="hero">
       <div class="wrap hero-inner">
-        <p class="eyebrow">{{ t.hero.eyebrow|h }}</p>
-        <h1>{{ t.hero.h1|h }}<br /><span class="accent">{{ t.hero.h1_accent|h }}</span></h1>
-        <p class="lede">{{ t.hero.lede|h }}</p>
-        <div class="cta-row">
-          <a class="btn btn-primary" href="{{ cv_href }}">{{ t.ui.hero_cv|h }}</a>
-          <a class="btn btn-ghost" href="{{ d.site.linkedin_url }}" rel="noopener">LinkedIn</a>
-          <a class="btn btn-ghost" href="{{ d.site.github_url }}" rel="noopener">GitHub</a>
-          <a class="btn btn-ghost" href="mailto:{{ d.site.email }}">{{ t.ui.email|h }}</a>
+        <div class="hero-content">
+          <p class="eyebrow">{{ t.hero.eyebrow|h }}</p>
+          <h1>{{ t.hero.h1|h }}<br /><span class="accent">{{ t.hero.h1_accent|h }}</span></h1>
+          <p class="lede">{{ t.hero.lede|h }}</p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="{{ cv_href }}">{{ t.ui.hero_cv|h }}</a>
+            <a class="btn btn-ghost" href="{{ d.site.linkedin_url }}" rel="noopener">LinkedIn</a>
+            <a class="btn btn-ghost" href="{{ d.site.github_url }}" rel="noopener">GitHub</a>
+            <a class="btn btn-ghost" href="mailto:{{ d.site.email }}">{{ t.ui.email|h }}</a>
+          </div>
         </div>
+        <img class="hero-portrait" src="{{ prefix }}assets/david-matzek.png" alt="{{ d.person_name|attr }}" width="768" height="768" />
         <ul class="facts">
 {% for fact in t.hero.facts %}
 {% set link = d.hero_fact_links[loop.index0] %}

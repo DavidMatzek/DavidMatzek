@@ -79,13 +79,14 @@ a:hover { text-decoration: underline; }
     linear-gradient(180deg, #fbfdfe, #fff);
   border-bottom: 1px solid var(--line);
 }
-.hero-inner { padding: 70px 20px 56px; }
+.hero-inner { display: grid; grid-template-columns: minmax(0, 1fr) 240px; align-items: center; gap: 34px 48px; padding: 70px 20px 56px; }
+.hero-portrait { display: block; width: 100%; height: auto; border-radius: var(--radius); box-shadow: var(--shadow); }
 .eyebrow { color: var(--accent-dark); font-weight: 700; letter-spacing: .12em; text-transform: uppercase; font-size: 13px; margin: 0 0 14px; }
 .hero h1 { font-size: clamp(2rem, 5vw, 3.25rem); line-height: 1.1; letter-spacing: -.02em; margin: 0 0 18px; font-weight: 800; }
 .hero h1 .accent { color: var(--accent); }
 .lede { font-size: clamp(1.05rem, 2vw, 1.3rem); color: var(--muted); max-width: 44ch; margin: 0 0 26px; }
-.cta-row { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 34px; }
-.facts { list-style: none; display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; padding: 0; margin: 0; }
+.cta-row { display: flex; flex-wrap: wrap; gap: 12px; }
+.facts { grid-column: 1 / -1; list-style: none; display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; padding: 0; margin: 0; }
 .facts li { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 14px 16px; }
 .facts strong { display: block; font-size: 1.35rem; color: var(--ink); font-weight: 800; }
 .facts span { color: var(--muted); font-size: 14px; }
@@ -201,9 +202,10 @@ a:hover { text-decoration: underline; }
   .nav a { padding: 10px 8px; }
   .lang-switch a { padding: 6px 12px; }
   [id] { scroll-margin-top: 96px; }
-  .hero-inner { padding: 40px 16px 36px; }
+  .hero-inner { grid-template-columns: minmax(0, 1fr); gap: 24px; padding: 40px 16px 36px; }
+  .hero-portrait { order: -1; width: min(160px, 100%); }
+  .hero h1 { overflow-wrap: anywhere; }
   .lede { margin-bottom: 22px; }
-  .cta-row { margin-bottom: 26px; }
   .section { padding: 44px 0; }
   .card, .case-block { padding: 18px; }
   .glossary > div { grid-template-columns: 1fr; gap: 2px; }
